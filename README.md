@@ -1,104 +1,48 @@
 <p align="center">
-  <img src="https://github.com/Temela/temela/blob/main/banner.png" alt="Fr. ND Banner" />
+  <img src="banner.png" alt="Fr. ND: Priest, Data Scientist, Healthcare Technologist, Researcher in AI and Ethics" />
 </p>
 
 <h1 align="center">👋🏽 Hi, I'm ND TChiemela, C.S.Sp.</h1>
 <h3 align="center">Catholic Priest | Data Scientist | Human-Centered Computing Advocate</h3>
 
 <p align="center">
-  🔍 Ethical AI • 💡 Health Tech for Good • 🌍 Researching Care-Focused Computing  
-  ✉️ <a href="mailto:tchiemela@gmail.com">tchiemela@gmail.com</a> • 🌐 <a href="https://www.linkedin.com/in/tchiemela">LinkedIn</a>
+  <a href="https://temela.github.io">Portfolio</a> •
+  <a href="https://www.linkedin.com/in/tchiemela">LinkedIn</a> •
+  <a href="https://orcid.org/0009-0000-1628-0658">ORCID</a> •
+  <a href="mailto:tchiemela@gmail.com">tchiemela@gmail.com</a>
 </p>
 
----
+I'm Fr. Anthony Nduka, a Spiritan priest in Nigeria who writes code. I founded the Spiritan Healthcare Apostolate, which cares for elderly and infirm members of my province, and that work shapes most of what I build and study: health data, ageing, and AI that respects the people it serves.
 
-## 🧠 Human at the Center, Always
+## Featured projects
 
-- ✝️ Priest by vocation. Researcher by training. Technologist by necessity.
-- 🧓 Designing for older adults, the sick, and the underserved—because compassion scales through design.
-- 🧪 Exploring **Ethics-Aware AI**, **HCI**, and **Accessible Tech** that prioritizes people over patterns.
-- 🧭 Working at the intersection of social mission and computational logic.
+| Project | What it does |
+|---|---|
+| [**CURA**](https://github.com/Temela/CURA) | Prototype health dashboard for elderly clergy, built with Streamlit on synthetic data, with an ethics whitepaper |
+| [**Parkinson's Detection**](https://github.com/Temela/Parkinson_Disease) | Compares five models on voice recordings; the final XGBoost model reaches 87% accuracy and 0.92 ROC-AUC |
+| [**Heart Disease Prediction**](https://github.com/Temela/Heart-Disease-Prediction) | K-Nearest Neighbors classifier with 86.96% test accuracy |
+| [**Energy Consumption**](https://github.com/Temela/Energy_Consumption_Prediction_Using_ML) | Forecasts daily power use with Random Forest and XGBoost |
+| [**Banking Retention**](https://github.com/Temela/Banking-Retention-Insights) | Customer churn analysis in Python and Power BI |
+| [**SpaceX Landing Prediction**](https://github.com/Temela/IBM-Data-Science-Capstone) | IBM Data Science capstone, from data collection to classification |
 
----
-### 🔍 Research Interests
-- Human-Centered Computing (HCC)
-- Healthcare Tech & Accessibility
-- Ethical AI and Responsible ML
-- Civic Tech & Distributed Systems
-- Religion + Technology Integration
+## Research interests
 
----
+Human-centered computing • Healthcare technology and accessibility • Ethical AI and responsible machine learning • Religion and technology
 
-## 🧪 Featured Projects
+## Publication
 
-### [`CURA`](https://github.com/Temela/CURA)
-> A compassion-driven health monitoring system for elderly clergy, integrating vital sign tracking, mood logs, and ethical design.
+**Real-Time Edge Analytics for IoT Networks: Optimizing Data Processing and Decision-Making in Smart Cities.** *International Journal of Research and Innovation in Applied Science*, IX(IX), September 2024. [DOI: 10.51584/IJRIAS.2024.909012](https://doi.org/10.51584/IJRIAS.2024.909012)
 
-### [`INEC Voter System`](https://github.com/Temela/INEC-Voter-System)
-> PGD project building a voice- and biometrics-enabled distributed voting and registration system for Nigerian elections.
+Talks and work under review are on my [publications page](https://temela.github.io/pages/publications.html).
 
-### [`CardioRisk ML`](https://github.com/Temela/CardioRisk-ML)
-> ML model predicting cardiovascular risk using healthcare datasets and clinical features.
+## Tools
 
----
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=fff)
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=flat)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat)
+![Unity](https://img.shields.io/badge/Unity-100000?style=flat&logo=unity&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-333333?style=flat&logo=figma&logoColor=white)
 
-## 📜 Selected Publications
-
-- **Edge Analytics in IoT for Smart Cities** (IJRIAS 2024)  
-- **Quantum Computing in Healthcare** *(Under Review)*  
-- **Big Data in Media Engagement** *(Under Review)*
-
-👉 [See all](https://github.com/Temela/publications)
-
----
-
-## 👨🏽‍🏫 Academic Experience
-
-- Graduate Teaching Assistant, Computer Science Dept., Spiritan University Nneochi  
-- Assistant Provincial Secretary & Director of Social Communications, Spiritans Nigeria  
-- Founder, Spiritan Healthcare Apostolate – focused on predictive elderly care models
-
----
-
-## ⚙️ Tools I Use to Think
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=fff)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-333333?style=for-the-badge&logo=figma&logoColor=white)
-
----
-
-## 📈 GitHub Stats (not why I do this, but still…)
-
-![Temela's GitHub stats](https://github-readme-stats.vercel.app/api?username=Temela&show_icons=true&theme=default)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Temela&layout=compact)
-
----
-
-## ✊ What I Do Beyond Code
-
-- 🗂️ Assistant Provincial Secretary, Spiritans Nigeria Southeast  
-- 🧑‍⚕️ Director, Spiritan Healthcare Apostolate (tech + care for elderly people)  
-- 📡 Director of Social Communications  
-- 🎙️ Preacher who writes code and builds systems that care
-
-> My tools serve people. Not the other way around.
-
----
-
-## 📬 Let’s Connect
-
-- 📧 Email: tchiemela@gmail.com
-- 🌍 [Academic Portfolio Website](https://temela.github.io)  
-- 📄 [CV](https://github.com/Temela/temela.github.io/blob/main/files/fr-nd-cv.pdf) 
-
----
-
-<p align="center">
-✝️ “Put people first. Then write code.”
-  - Fr. ND
-</p>
+<p align="center"><i>“Put people first. Then write code.”</i></p>
